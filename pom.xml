@@ -78,7 +78,7 @@
         <commons-io.version>2.22.0</commons-io.version>
         <pdfbox.version>3.0.8</pdfbox.version>
         <aws-sdk-s3.version>2.56.0</aws-sdk-s3.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <wiremock-testcontainers-module.version>1.0-alpha-15</wiremock-testcontainers-module.version>
         <system-stubs.version>2.1.8</system-stubs.version>
 
