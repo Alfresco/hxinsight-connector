@@ -82,7 +82,7 @@
         <wiremock-testcontainers-module.version>1.0-alpha-15</wiremock-testcontainers-module.version>
         <system-stubs.version>2.1.8</system-stubs.version>
 
-        <mapstruct.version>1.6.3</mapstruct.version>
+        <mapstruct.version>1.7.0</mapstruct.version>
         <lombok.version>1.18.48</lombok.version>
 
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
